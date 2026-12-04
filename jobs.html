@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Agricultural And Farm Jobs in Europe | Farm Workers EU</title>
+<meta name="description" content="Search 1200+ agricultural jobs across Europe.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--primary:#0d1f2d;--accent:#f59e0b;--light:#f8fafc;--dark:#1e293b;--success:#22c55e}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:var(--dark);background:var(--light)}
+.header{background:var(--primary);color:#fff;padding:15px 20px;position:sticky;top:0;z-index:100}
+.header-content{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-size:1.4rem;font-weight:bold;color:#fff;text-decoration:none}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:15px}
+.nav-links a{color:#fff;text-decoration:none;padding:8px 16px;border-radius:6px;transition:background 0.2s}
+.nav-links a:hover{background:rgba(255,255,255,0.1)}
+.nav-links a.cta{background:var(--accent)}
+.search-section{background:var(--primary);padding:30px 20px;color:#fff}
+.search-container{max-width:1200px;margin:0 auto}
+.search-title{font-size:1.8rem;margin-bottom:20px;text-align:center}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-bottom:20px}
+.filter-group label{display:block;font-size:0.85rem;margin-bottom:5px;opacity:0.9}
+.filter-group select,.filter-group input{width:100%;padding:12px;border:none;border-radius:6px;font-size:1rem}
+.search-btn{background:var(--accent);color:#fff;border:none;padding:14px 40px;font-size:1.1rem;border-radius:6px;cursor:pointer;font-weight:600;transition:transform 0.2s}
+.search-btn:hover{transform:scale(1.02)}
+.results-info{max-width:1200px;margin:20px auto;padding:0 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.results-count{font-size:1.1rem;color:var(--dark)}
+.results-count strong{color:var(--accent)}
+.sort-select{padding:8px 12px;border:1px solid #ddd;border-radius:6px}
+.jobs-container{max-width:1200px;margin:0 auto;padding:20px}
+.jobs-grid{display:grid;gap:15px}
+.job-card{background:#fff;border-radius:10px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,0.06);display:grid;grid-template-columns:1fr auto;gap:15px;align-items:start;transition:box-shadow 0.2s}
+.job-card:hover{box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+.job-info h3{font-size:1.1rem;color:var(--primary);margin-bottom:8px}
+.job-meta{display:flex;flex-wrap:wrap;gap:10px;font-size:0.9rem;color:#666}
+.job-meta span{display:flex;align-items:center;gap:4px}
+.job-tag{background:var(--light);padding:4px 10px;border-radius:4px;font-size:0.8rem}
+.job-tag.urgent{background:#fef2f2;color:#dc2626}
+.job-actions{display:flex;flex-direction:column;gap:8px;min-width:120px}
+.apply-btn{background:var(--accent);color:#fff;text-decoration:none;padding:10px 20px;border-radius:6px;text-align:center;font-weight:600;transition:transform 0.2s}
+.apply-btn:hover{transform:scale(1.05)}
+.view-btn{background:#fff;color:var(--primary);text-decoration:none;padding:8px 16px;border-radius:6px;text-align:center;border:1px solid #ddd;font-size:0.9rem}
+.loading{text-align:center;padding:60px 20px;color:#666}
+.loading-spinner{width:40px;height:40px;border:4px solid #ddd;border-top-color:var(--accent);border-radius:50%;animation:spin 1s linear infinite;margin:0 auto 15px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.no-results{text-align:center;padding:60px 20px;color:#666}
+.pagination{display:flex;justify-content:center;gap:8px;margin:30px 0;flex-wrap:wrap}
+.page-btn{padding:10px 16px;border:1px solid #ddd;background:#fff;border-radius:6px;cursor:pointer;transition:all 0.2s}
+.page-btn:hover,.page-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.page-btn:disabled{opacity:0.5;cursor:not-allowed}
+.footer{background:var(--dark);color:#fff;padding:30px 20px;text-align:center;margin-top:40px}
+.footer a{color:var(--accent)}
+@media(max-width:768px){
+.job-card{grid-template-columns:1fr}
+.job-actions{flex-direction:row;min-width:auto}
+.filters{grid-template-columns:1fr}
+}
+</style>
+
+<link rel="canonical" href="https://farmworkers.eu/jobs.html">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Farm Workers EU">
+<meta property="og:description" content="Agricultural & farming jobs in Europe">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://farmworkers.eu/jobs.html">
+<meta property="og:site_name" content="Farm Workers EU">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Farm Workers EU">
+<meta name="twitter:description" content="Agricultural & farming jobs in Europe">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Farm Workers EU", "description": "Agricultural & farming jobs in Europe", "url": "https://farmworkers.eu/jobs.html", "publisher": {"@type": "Organization", "name": "Farm Workers EU", "url": "https://farmworkers.eu/"}, "dateModified": "2026-02-28", "inLanguage": "en"}</script>
+</head>
+<body>
+
+<header class="header">
+<div class="header-content">
+<a href="/" class="logo">Farm Workers <span>EU</span></a>
+<nav class="nav-links">
+<a href="/">Home</a>
+<a href="/jobs.html">Search Jobs</a>
+<a href="/apply.html" class="cta">Apply Now</a>
+</nav>
+</div>
+</header>
+
+<section class="search-section">
+<div class="search-container">
+<h1 class="search-title">Search Agricultural And Farm Jobs in Europe</h1>
+<div class="filters">
+<div class="filter-group">
+<label>Keyword</label>
+<input type="text" id="keyword" placeholder="Job title, company...">
+</div>
+<div class="filter-group">
+<label>Country</label>
+<select id="country">
+<option value="">All Countries</option>
+</select>
+</div>
+<div class="filter-group">
+<label>Industry</label>
+<select id="industry">
+<option value="">All Industries</option>
+</select>
+</div>
+<div class="filter-group">
+<label>Posted</label>
+<select id="posted">
+<option value="">Any Time</option>
+<option value="7">Last 7 days</option>
+<option value="14">Last 14 days</option>
+<option value="30">Last 30 days</option>
+</select>
+</div>
+</div>
+<center><button class="search-btn" onclick="searchJobs()">Search Jobs</button></center>
+</div>
+</section>
+
+<div class="results-info">
+<div class="results-count">Showing <strong id="showing">0</strong> of <strong id="total">0</strong> jobs</div>
+<select class="sort-select" id="sort" onchange="searchJobs()">
+<option value="date">Newest First</option>
+<option value="title">Title A-Z</option>
+<option value="company">Company A-Z</option>
+<option value="country">Country A-Z</option>
+</select>
+</div>
+
+<div class="jobs-container">
+<div id="jobs-list" class="jobs-grid">
+<div class="loading">
+<div class="loading-spinner"></div>
+<p>Loading jobs...</p>
+</div>
+</div>
+<div id="pagination" class="pagination"></div>
+</div>
+
+<footer class="footer">
+<p>Farm Workers EU - Connecting workers with European employers</p>
+<p style="margin-top:10px"><a href="/privacy.html">Privacy</a> | <a href="mailto:office@farmworkers.eu">Contact</a></p>
+</footer>
+
+<script>
+let allJobs = [];
+let filteredJobs = [];
+let currentPage = 1;
+const perPage = 20;
+
+async function loadJobs() {
+    try {
+        const response = await fetch('/jobs.json');
+        allJobs = await response.json();
+        populateFilters();
+        searchJobs();
+    } catch (error) {
+        document.getElementById('jobs-list').innerHTML = '<div class="no-results"><p>Error loading jobs. Please refresh the page.</p></div>';
+    }
+}
+
+function populateFilters() {
+    const countries = [...new Set(allJobs.map(j => j.country_code).filter(Boolean))].sort();
+    const industries = [...new Set(allJobs.map(j => j.industry).filter(Boolean))].sort();
+
+    const countrySelect = document.getElementById('country');
+    countries.forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c;
+        opt.textContent = c;
+        countrySelect.appendChild(opt);
+    });
+
+    const industrySelect = document.getElementById('industry');
+    industries.forEach(i => {
+        const opt = document.createElement('option');
+        opt.value = i;
+        opt.textContent = i;
+        industrySelect.appendChild(opt);
+    });
+}
+
+function searchJobs() {
+    const keyword = document.getElementById('keyword').value.toLowerCase();
+    const country = document.getElementById('country').value;
+    const industry = document.getElementById('industry').value;
+    const posted = document.getElementById('posted').value;
+    const sort = document.getElementById('sort').value;
+
+    filteredJobs = allJobs.filter(job => {
+        if (keyword && !job.title.toLowerCase().includes(keyword) &&
+            !job.company.toLowerCase().includes(keyword)) return false;
+        if (country && job.country_code !== country) return false;
+        if (industry && job.industry !== industry) return false;
+        if (posted) {
+            const jobDate = new Date(job.posted);
+            const cutoff = new Date();
+            cutoff.setDate(cutoff.getDate() - parseInt(posted));
+            if (jobDate < cutoff) return false;
+        }
+        return true;
+    });
+
+    // Sort
+    filteredJobs.sort((a, b) => {
+        switch(sort) {
+            case 'title': return a.title.localeCompare(b.title);
+            case 'company': return a.company.localeCompare(b.company);
+            case 'country': return (a.country_code || '').localeCompare(b.country_code || '');
+            default: return new Date(b.posted) - new Date(a.posted);
+        }
+    });
+
+    currentPage = 1;
+    renderJobs();
+}
+
+function renderJobs() {
+    const start = (currentPage - 1) * perPage;
+    const end = start + perPage;
+    const pageJobs = filteredJobs.slice(start, end);
+
+    document.getElementById('total').textContent = filteredJobs.length;
+    document.getElementById('showing').textContent = Math.min(end, filteredJobs.length);
+
+    if (pageJobs.length === 0) {
+        document.getElementById('jobs-list').innerHTML = '<div class="no-results"><p>No jobs found matching your criteria.</p><p>Try adjusting your filters.</p></div>';
+        document.getElementById('pagination').innerHTML = '';
+        return;
+    }
+
+    const html = pageJobs.map(job => `
+        <div class="job-card">
+            <div class="job-info">
+                <h3>${escapeHtml(job.title)}</h3>
+                <div class="job-meta">
+                    <span>${escapeHtml(job.company)}</span>
+                    <span class="job-tag">${escapeHtml(job.country_code || 'Europe')}</span>
+                    ${job.industry ? `<span class="job-tag">${escapeHtml(job.industry)}</span>` : ''}
+                    ${job.urgent ? '<span class="job-tag urgent">Urgent</span>' : ''}
+                </div>
+                <div class="job-meta" style="margin-top:8px">
+                    <span>${job.salary_display || 'Competitive salary'}</span>
+                    <span>Posted: ${job.posted}</span>
+                </div>
+            </div>
+            <div class="job-actions">
+                <a href="${job.apply_url || '/apply.html'}" class="apply-btn">Apply</a>
+                <a href="${job.source_url}" target="_blank" class="view-btn">Details</a>
+            </div>
+        </div>
+    `).join('');
+
+    document.getElementById('jobs-list').innerHTML = html;
+    renderPagination();
+}
+
+function renderPagination() {
+    const totalPages = Math.ceil(filteredJobs.length / perPage);
+    if (totalPages <= 1) {
+        document.getElementById('pagination').innerHTML = '';
+        return;
+    }
+
+    let html = '';
+    html += `<button class="page-btn" onclick="goToPage(${currentPage - 1})" ${currentPage === 1 ? 'disabled' : ''}>Prev</button>`;
+
+    for (let i = 1; i <= totalPages; i++) {
+        if (i === 1 || i === totalPages || (i >= currentPage - 2 && i <= currentPage + 2)) {
+            html += `<button class="page-btn ${i === currentPage ? 'active' : ''}" onclick="goToPage(${i})">${i}</button>`;
+        } else if (i === currentPage - 3 || i === currentPage + 3) {
+            html += `<span style="padding:10px">...</span>`;
+        }
+    }
+
+    html += `<button class="page-btn" onclick="goToPage(${currentPage + 1})" ${currentPage === totalPages ? 'disabled' : ''}>Next</button>`;
+    document.getElementById('pagination').innerHTML = html;
+}
+
+function goToPage(page) {
+    const totalPages = Math.ceil(filteredJobs.length / perPage);
+    if (page < 1 || page > totalPages) return;
+    currentPage = page;
+    renderJobs();
+    window.scrollTo({top: 300, behavior: 'smooth'});
+}
+
+function escapeHtml(text) {
+    if (!text) return '';
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+}
+
+// Enter key triggers search
+document.getElementById('keyword').addEventListener('keypress', e => {
+    if (e.key === 'Enter') searchJobs();
+});
+
+// Load jobs on page load
+loadJobs();
+</script>
+
+<!-- Telegram Channel Widget -->
+<a href="https://t.me/jobsineurope" class="telegram-channel-float" target="_blank" title="Jobs in Europe">
+<svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+</a>
+<style>
+.telegram-channel-float{position:fixed;width:60px;height:60px;bottom:90px;right:20px;background:#0088cc;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.25);z-index:1000;transition:transform .2s,background .2s}
+.telegram-channel-float:hover{transform:scale(1.1);background:#006699}
+</style>
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]]),a[o[0]]=t}for(var c=0;c<2;c++)g(i,s[c]),e._c=[void 0].concat(e._c||[])};function d(t){var o=t.gapi||{};return o.load,o.load=function(e,n,p){}};e.init=function(i,s){var a="analytics/0.0.6";t.Sentry&&t.Sentry.init({dsn:"https://82357b598ee347b2b3f16e0b32083c91@sentry.tryghost.io/593"})};o=t.createElement("script");o.async=!0;o.src="https://us-assets.i.posthog.com/static/array.js";p=t.getElementsByTagName("script")[0];p.parentNode.insertBefore(o,p);e.i=[]} )(window,window.posthog||[]);
+posthog.init("phc_shRANXNXNAHmSgf3Y3pBHWyg3X2h7C87B8xoem3rWehi",{api_host:'https://us.i.posthog.com'})
+</script>
+</body>
+</html>
