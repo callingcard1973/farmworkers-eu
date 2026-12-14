@@ -1,0 +1,15 @@
+# FarmWorkers.eu - Robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://farmworkers.eu/sitemap.xml
+
+# Disallow admin/api paths
+Disallow: /api/
+Disallow: /functions/
+Disallow: /wrangler.toml
+Disallow: /schema.sql
+Disallow: /README.md
+Disallow: /DEPLOY_CHECKLIST.md
+Disallow: /DOMAIN_SETUP.md
+Disallow: /PROJECT_PLAN.md

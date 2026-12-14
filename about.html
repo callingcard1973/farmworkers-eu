@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Târgul de Joburi Meserii Agricole Buzău - Conectăm fermierii din România cu muncitori calificați pentru empleatori din Europa de Vest.">
+    <title>Despre Noi - Târgul de Joburi Meserii Agricole Buzău 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #1B5E20; --primary-light: #2E7D32; --primary-dark: #124515;
+            --secondary: #F57F17; --secondary-light: #FFB300;
+            --text: #1A1A2E; --text-light: #4A4A6A; --bg: #FAFAFA; --white: #FFFFFF;
+            --border: #E0E0E0; --shadow: 0 4px 20px rgba(0,0,0,0.08);
+            --radius: 12px; --transition: all 0.3s ease;
+        }
+        body { font-family: 'Inter', sans-serif; line-height: 1.7; color: var(--text); background: var(--bg); }
+        .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+        header { background: var(--white); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+        .header-inner { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; max-width: 960px; margin: 0 auto; }
+        .logo { font-weight: 700; font-size: 1.25rem; color: var(--primary); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+        .logo svg { width: 32px; height: 32px; }
+        nav a { margin-left: 24px; color: var(--text-light); text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: var(--transition); }
+        nav a:hover { color: var(--primary); }
+        main { padding: 60px 0; }
+        .hero { text-align: center; padding: 40px 0; }
+        .hero h1 { font-size: 2.5rem; font-weight: 700; color: var(--primary); margin-bottom: 16px; line-height: 1.2; }
+        .hero .subtitle { font-size: 1.25rem; color: var(--text-light); max-width: 700px; margin: 0 auto; }
+        .section { background: var(--white); border-radius: var(--radius); padding: 40px; margin-bottom: 32px; box-shadow: var(--shadow); }
+        .section h2 { font-size: 1.75rem; font-weight: 700; color: var(--primary); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
+        .section h2::before { content: ''; width: 4px; height: 28px; background: var(--secondary); border-radius: 2px; }
+        .section p { margin-bottom: 16px; color: var(--text-light); }
+        .section ul { margin-left: 20px; margin-bottom: 16px; color: var(--text-light); }
+        .section li { margin-bottom: 8px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 24px; }
+        .card { background: var(--bg); border-radius: var(--radius); padding: 24px; border: 1px solid var(--border); transition: var(--transition); }
+        .card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+        .card h3 { font-size: 1.1rem; font-weight: 600; color: var(--primary); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+        .card p { font-size: 0.95rem; color: var(--text-light); margin: 0; }
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; margin: 32px 0; }
+        .stat { text-align: center; padding: 24px; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); border-radius: var(--radius); color: var(--white); }
+        .stat .number { font-size: 2.5rem; font-weight: 700; line-height: 1; }
+        .stat .label { font-size: 0.95rem; opacity: 0.9; margin-top: 4px; }
+        .partners { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: center; margin-top: 24px; opacity: 0.6; }
+        .partners img { height: 40px; filter: grayscale(100%); transition: var(--transition); }
+        .partners img:hover { filter: grayscale(0%); opacity: 1; }
+        .cta-banner { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: var(--white); border-radius: var(--radius); padding: 48px; text-align: center; margin-top: 32px; }
+        .cta-banner h2 { color: var(--white); margin-bottom: 16px; }
+        .cta-banner h2::before { display: none; }
+        .btn { display: inline-block; background: var(--secondary); color: var(--text); padding: 14px 32px; border-radius: 8px; font-weight: 600; text-decoration: none; transition: var(--transition); border: none; cursor: pointer; font-size: 1rem; }
+        .btn:hover { background: var(--secondary-light); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(245, 127, 23, 0.4); }
+        .btn-outline { background: transparent; border: 2px solid var(--white); color: var(--white); }
+        .btn-outline:hover { background: var(--white); color: var(--primary); }
+        footer { background: var(--text); color: rgba(255,255,255,0.7); padding: 48px 0 24px; margin-top: 48px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; margin-bottom: 32px; }
+        .footer-col h4 { color: var(--white); font-size: 1rem; font-weight: 600; margin-bottom: 16px; }
+        .footer-col a { display: block; color: rgba(255,255,255,0.7); text-decoration: none; margin-bottom: 8px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--secondary-light); }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px; text-align: center; font-size: 0.85rem; }
+        @media (max-width: 640px) {
+            .hero h1 { font-size: 1.75rem; }
+            .section { padding: 24px; }
+            .header-inner { flex-direction: column; gap: 16px; }
+            nav a { margin: 0 12px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2L4 8v16l12 6 12-6V8L16 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M16 8v16" stroke="currentColor" stroke-width="2"/>
+                    <path d="M8 12h16M8 16h16M8 20h16" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                FarmWorkers.eu
+            </a>
+            <nav>
+                <a href="/">Acasă</a>
+                <a href="/exhibitor.html">Pentru Fermieri</a>
+                <a href="/jobseeker.html">Pentru Muncitori</a>
+                <a href="/about.html" style="color: var(--primary);">Despre</a>
+                <a href="/contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Despre Târgul de Joburi<br><span style="color: var(--secondary);">Meserii Agricole Buzău</span></h1>
+            <p class="subtitle">Prima ediție: 2–3 Aprilie 2027 • Buzău, România<br>Organizat de INTERJOB / FREEBUFF pentru a conecta agricultura românească cu piețele europene.</p>
+        </section>
+
+        <section class="section">
+            <h2>Misiunea Noastră</h2>
+            <p>Într-o Românie unde agricultura rămâne motorul economiei rurale, dar muncitorii calificați emigrează spre Europa de Vest, noi construim un <strong>punct de întâlnire direct</strong> între cei doi părți.</p>
+            <p>Târgul de Joburi <strong>Meserii Agricole Buzău</strong> nu e o beză de CV-uri. E o zi în care fermierii din județul Buzău (și din zonele limitrofe) stau la masă cu empleatori din Germania, Olanda, Belgia, Danemarca, Austria — care <strong>vin să recruteze direct</strong> muncitori români pentru joburi stabile, legale, bine plătite în agricultură europeană.</p>
+        </section>
+
+        <section class="section">
+            <h2>De Ce Buzău?</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>🚜 Tradiție agricolă puternică</h3>
+                    <p>Județul Buzău are suprafețe agricole extinse, culturi de câmp, viticultură, pomicultură și zootehnie — o bază reală de muncitori cu experiență.</p>
+                </div>
+                <div class="card">
+                    <h3>🎓 Școli agricole de elită</h3>
+                    <p>Liceul Tehnologic Agricol "Dimitrie Cantemir" Buzău + proximitatea USAMV București = absolutiv cu competențe practice.</p>
+                </div>
+                <div class="card">
+                    <h3>🛣️ Accesibilitate</h3>
+                    <p>A 120 km de București, pe A2 / DN2, cu gară CFR — ușor de atins pentru muncitori din zonele rurale (Nehoiu, Pătârlagele, Vernești, Râmnicu Sărat).</p>
+                </div>
+                <div class="card">
+                    <h3>🤝 Comunitate receptivă</h3>
+                    <p>Primăria, AJOFM Buzău, Direcția Agricultură și asociațiile locale susțin inițiativele care aduc joburi stabile pentru tineri.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Ce Oferim Employerilor din Europa de Vest</h2>
+            <p>Nu veniți la o fair generică. Veniti la un <strong>pool concentrat de muncitori agricoli români</strong> care:</p>
+            <ul>
+                <li>Au experiență reală: tractoriști, combinești, zootehnicieni, mecano-agricoli, muncitori recoltă/legumicultură</li>
+                <li>Știu să lucreze pe teren, nu doar pe hârtie — majoritatea au muncit pe exploatații proprii sau la vecini</li>
+                <li>Sunt motivați să plece legal, pe contract, cu salarii europene (2.500–4.000+ EUR net/lună)</li>
+                <li>Au actele în regulă: pașaport, certificat medical, Cazier, anhesch (unde e cazul)</li>
+                <li>Vorbesc germană / engleză / olandeză la nivel conversațional (multii au lucrat deja în străinătate sau au cursuri)</li>
+            </ul>
+            <p style="margin-top: 16px;"><strong>La eveniment:</strong> Stand dedicat, slot de prezentare 10 min, speed-interview-uri programate (10 min/candidat), acces la baza de date CV-uri pre-event, suport logistic (cazare, transport, traducători).</p>
+        </section>
+
+        <section class="section">
+            <h2>Ce Oferim Muncitorilor Români</h2>
+            <ul>
+                <li><strong>Acces direct</strong> la 10–15 empleatori verificați din Germania, Olanda, Belgia, Danemarca, Austria</li>
+                <li><strong>Joburi reale</strong>: operator combine, tractorist, zootehnician (bovine/ovine/suine/avicole), mecanic agricol, muncitor legumicultură/seră, operator irigații</li>
+                <li><strong>Contracte</strong>: sezoniere (3–9 luni) sau permanente, cu cazare asigurată, asigurare medicală, transport plătit</li>
+                <li><strong>Workshop-uri practice</strong>: contract de muncă străinătate — ce verifici, drepturi, taxe, pensie, reunire familie</li>
+                <li><strong>CV Corner</strong>: tipărire CV europass, traducere, consiliere gratuită</li>
+                <li><strong>Intrare liberă</strong> — doar înregistrare la intrare pentru statistică</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Modelul Noștru: Transparență & Legalitate</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>✅ Zero taxă pentru muncitori</h3>
+                    <p>Nu perceputăm comision de la candidați. Veniturile vin din pachete exposanți și sponsorizări parteneri.</p>
+                </div>
+                <div class="card">
+                    <h3>✅ Employeri verificați</h3>
+                    <p>Fiecare companie străină e validată: CUI european, contracte type, referințe muncitori anteriori, cazare reală.</p>
+                </div>
+                <div class="card">
+                    <h3>✅ Contracte în română</h3>
+                    <p>Toate ofertele au anexă traducere română. Muncitorul semnează știind exact ce primește.</p>
+                </div>
+                <div class="card">
+                    <h3>✅ Support post-plasare</h3>
+                    <p>Lină directă 3 luni după angajare. Mediere litigii, suport cazare, integrare.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Organizatori & Parteneri</h2>
+            <p><strong>INTERJOB / FREEBUFF</strong> — platformă românească de recrutare și matching în agricultură, construcții, logistică. Activă din 2023, bază de date 15.000+ muncitori agricoli, parteneri 고용 în 5 țări UE.</p>
+            <p>Parteneri instituționali (în discuții avansate):</p>
+            <div class="partners">
+                <img src="/assets/images/partners/ajofm-buzau.svg" alt="AJOFM Buzău" onerror="this.style.display='none'">
+                <img src="/assets/images/partners/consiliu-judetean-buzau.svg" alt="Consiliul Județean Buzău" onerror="this.style.display='none'">
+                <img src="/assets/images/partners/primaria-buzau.svg" alt="Primăria Buzău" onerror="this.style.display='none'">
+                <img src="/assets/images/partners/directia-agricultura.svg" alt="Direcția Agricultură Buzău" onerror="this.style.display='none'">
+                <img src="/assets/images/partners/liceu-agricol.svg" alt="Liceul Agricol Dimitrie Cantemir" onerror="this.style.display='none'">
+            </div>
+            <p style="margin-top: 16px; font-size: 0.9rem; color: var(--text-light);">* Logo-uri afișate după semnarea protocolurilor de parteneriat.</p>
+        </section>
+
+        <section class="section">
+            <h2>Istoric & Viitor</h2>
+            <div class="stats">
+                <div class="stat">
+                    <div class="number">1</div>
+                    <div class="label">Ediție Pilot (2027)</div>
+                </div>
+                <div class="stat">
+                    <div class="number">15+</div>
+                    <div class="label">Employeri UE Țintă</div>
+                </div>
+                <div class="stat">
+                    <div class="number">500+</div>
+                    <div class="label">Muncitori Așteptați</div>
+                </div>
+                <div class="stat">
+                    <div class="number">200+</div>
+                    <div class="label">Plasări Anuale Țintă</div>
+                </div>
+            </div>
+            <p>Ediția pilot (Aprilie 2027) validează modelul. De 2028, <strong>FarmWorkers.eu devine eveniment anual recurent</strong> (martie), extins la:</p>
+            <ul>
+                <li>2 zile complete (Vineri + Sâmbătă)</li>
+                <li>Locație permanentă (Sala Polivalentă / Complex Expo Buzău)</li>
+                <li>Evenimente satelite: Brașov (zootehnie), Constanța (legumicultură/seră), Timișoara (culturi de câmp/mecanizare)</li>
+                <li>Platformă online farmworkers.eu activă tot anul: job board, matching automat, resurse legale</li>
+            </ul>
+        </section>
+
+        <section class="cta-banner">
+            <h2>Vrei să Fii Parte?</h2>
+            <p style="margin-bottom: 24px; opacity: 0.9; font-size: 1.1rem;">Înscrie-te acum — locurile la speed-interview-uri sunt limitate.</p>
+            <a href="/exhibitor.html" class="btn" style="margin-right: 16px;">Înscriere Employer</a>
+            <a href="/jobseeker.html" class="btn btn-outline">Înscriere Muncitor</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>FarmWorkers.eu</h4>
+                    <a href="/">Acasă</a>
+                    <a href="/about.html">Despre Noi</a>
+                    <a href="/exhibitor.html">Pentru Fermieri</a>
+                    <a href="/jobseeker.html">Pentru Muncitori</a>
+                    <a href="/contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="/terms.html">Termeni și Condiții</a>
+                    <a href="/privacy.html">Politica de Confidențialitate</a>
+                    <a href="/cookies.html">Cookie Policy</a>
+                    <a href="/gdpr.html">Drepturi GDPR</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Organizator</h4>
+                    <a href="https://interjob.ro" target="_blank" rel="noopener">INTERJOB.ro</a>
+                    <a href="https://freebuff.ro" target="_blank" rel="noopener">FREEBUFF</a>
+                    <p style="margin-top: 8px; font-size: 0.85rem; color: rgba(255,255,255,0.5);">CUI: ROXXXXXXXXX<br>Buzău, România</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <a href="mailto:contact@farmworkers.eu">contact@farmworkers.eu</a>
+                    <a href="tel:+40xxxxxxxxx">+40 XXX XXX XXX</a>
+                    <div style="margin-top: 16px;">
+                        <a href="https://facebook.com/farmworkers.eu" target="_blank" rel="noopener" style="display: inline-block; margin-right: 12px;">Facebook</a>
+                        <a href="https://linkedin.com/company/farmworkers-eu" target="_blank" rel="noopener">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2027 FarmWorkers.eu • Toate drepturile rezervate • Organizat de INTERJOB / FREEBUFF
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

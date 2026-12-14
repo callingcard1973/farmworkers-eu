@@ -1,0 +1,26 @@
+name = "farmworkers-eu"
+main = "functions/api/[[path]].js"
+compatibility_date = "2026-12-13"
+compatibility_flags = ["nodejs_compat"]
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "farmworkers-db"
+database_id = "REPLACE_WITH_YOUR_DATABASE_ID"  # Get from: wrangler d1 create farmworkers-db
+
+# KV namespace for rate limiting (optional)
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT"
+# id = "REPLACE_WITH_KV_ID"
+
+# Environment variables (set in Cloudflare Pages dashboard)
+# [vars]
+# BREVO_API_KEY = ""
+# NOTIFY_EMAIL = ""
+
+# Build configuration for Cloudflare Pages
+# Pages automatically detects this as a static site with functions
+# Build command: echo "static site"
+# Build output directory: public
+# Root directory: /
